@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Lembar kalender berhuruf T. Segaya dengan ikon Main Bentar: kotak penuh, bentuk tebal, jelas di tab browser (16 piksel) -->
+  <rect width="64" height="64" rx="14" fill="#2149c1"/>
+  <rect x="7" y="8" width="50" height="49" rx="8" fill="#fff"/>
+  <path d="M7 20V16Q7 8 15 8H49Q57 8 57 16V20Z" fill="#e4392f"/>
+  <path d="M17 31H47M32 31V49" stroke="#1b2130" stroke-width="10" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Sosis dengan ikat kepala. Segaya dengan ikon Main Bentar: kotak penuh, bentuk tebal, jelas di tab browser (16 piksel) -->
+  <clipPath id="a"><rect width="64" height="64" rx="14"/></clipPath>
+  <g clip-path="url(#a)">
+    <path fill="#8fe0a0" d="M0 0h64v64H0z"/>
+    <!-- Ujung ikat kepala yang berkibar -->
+    <path d="M16 20L3 13L6 23L3 32L16 28Z" fill="#1d3f9e" stroke="#1d3f9e" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M13 66V26Q13 6 34 6T55 26V66Z" fill="#d9482b"/>
+    <path d="M13 18H55V29H13Z" fill="#1d3f9e"/>
+    <ellipse cx="25" cy="42" rx="6" ry="7.5" fill="#fff"/>
+    <ellipse cx="44" cy="42" rx="6" ry="7.5" fill="#fff"/>
+    <circle cx="27" cy="43" r="3.5" fill="#1b2130"/>
+    <circle cx="46" cy="43" r="3.5" fill="#1b2130"/>
+  </g>
+</svg>
